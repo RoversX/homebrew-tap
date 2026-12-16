@@ -12,7 +12,8 @@ cask "launchnext" do
   app "LaunchNext.app"
 
   caveats <<~EOS
-    LaunchNext is not notarized by Apple. If macOS blocks the app on first launch,
-    go to System Settings → Privacy & Security → scroll down and click "Allow Anyway".
+    If you find that macOS blocks LaunchNext on first launch, go to
+    System Settings → Privacy & Security. Choose "Open Anyway" only if
+    you trust the source and have verified the download.
   EOS
 end
